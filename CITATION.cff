@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use Nasib, please cite it as below."
 title: "Nasib: a multi-feature stylometric framework for Arabic authorship attribution"
 version: "1.0.0"
+doi: 10.5281/zenodo.25221192
 date-released: "2026-12-15"
 license: MIT
 authors:

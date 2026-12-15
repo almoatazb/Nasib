@@ -1,5 +1,7 @@
 # Nasib: a multi-feature stylometric framework for Arabic authorship attribution
 
+**DOI:** [10.5281/zenodo.25221192](https://doi.org/10.5281/zenodo.25221192) (version 1.0.0). All versions: [10.5281/zenodo.25221191](https://doi.org/10.5281/zenodo.25221191).
+
 Stylometric attribution for Arabic texts with a transparent ten-feature ensemble, best-file scoring, and evidence levels calibrated on
 an open-set null (texts whose author is absent from the reference set). Textual-overlap evidence is reported separately from
 stylistic evidence.
