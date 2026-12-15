@@ -1,0 +1,76 @@
+{
+ "weights": {
+  "ngram": 0.25,
+  "function_words": 0.18,
+  "burrows": 0.17,
+  "sentence": 0.09,
+  "msttr": 0.07,
+  "punctuation": 0.06,
+  "morphology": 0.06,
+  "connectives": 0.05,
+  "word_lengths": 0.04,
+  "pos_proxies": 0.03
+ },
+ "scoring": "instance",
+ "ngram_max": 3,
+ "mfw_top_n": 200,
+ "min_chars": 500,
+ "normalization": {
+  "diacritics": true,
+  "alef": true,
+  "teh": true,
+  "yeh": true
+ },
+ "translated_genres": [],
+ "min_tokens_measurable": null,
+ "min_tokens_stable": null,
+ "editorial_patterns": [
+  "^\\s*دليل الكتابة\\s*$",
+  "في كتابة هذا المخطوط تنبيهات",
+  "وضعت العناوين",
+  "بعض الكلمات تأتي فوق الكلمة",
+  "^\\s*الرموز\\s*:",
+  "^\\s*؟؟؟\\s*:\\s*كلمة مطموسة",
+  "^\\s*؟\\*\\s*:\\s*كلمة مُ?ستنتجة|^\\s*؟\\*\\s*:\\s*كلمة نستنتجها",
+  "ثلاث نقاط بين هلالين",
+  "^\\s*&&&\\s*:",
+  "^\\s*الحواشي السفلية\\s*:?\\s*$",
+  "\\(رقم الحاشية\\)",
+  "^\\s*تنبيهات خاصة بالنص\\s*$",
+  "في حكمة سليمان وما بعدها وردت بعض الكلمات"
+ ],
+ "editorial_blocks": [
+  [
+   "^\\s*\\[دليل المخطوط",
+   "^\\s*[-_=]{8,}\\s*$"
+  ]
+ ],
+ "scoring_aggregation": "best",
+ "scoring_top_k": 2,
+ "min_profile_tokens": 5000,
+ "author_aliases": {
+  "أبو الفرج بن الطيب": "أبو الفرج عبد الله بن الطيب",
+  "ساويروس ابن المقفع": "ساويرس بن المقفع",
+  "ثاوذوروس أبي قرة": "ثاوذورس أبو قرة",
+  "البابا غُبريال بن تُريك": "غبريال بن تريك",
+  "شمس الرئاسة أبو البركات ابن كبر": "شمس الرياسة أبو البركات ابن كبر",
+  "صليبا بن يوحنا الموصليّ": "صليبا بن يوحنا الموصلي",
+  "ثياذرس": "ثاوذورس أبو قرة",
+  "البطريرك إيليا الثاني": "إيليا الثاني"
+ },
+ "candidate_exclude_patterns": [
+  "مجهول",
+  "الكنيسة الكاثوليكية",
+  "مجموعة من المؤلفين",
+  "منسوب",
+  "نسبة",
+  "مجموع قوانين",
+  "أحد علماء"
+ ],
+ "reference_label_patterns": [],
+ "unknown_translated_title_patterns": [],
+ "reference_file_patterns": [],
+ "markers": [],
+ "candidate_scope": "same_group",
+ "group_regex": "^(\\d{2}) - "
+}

@@ -1,0 +1,192 @@
+{
+ "threshold": 0.057,
+ "rule": "smallest gap threshold with open-set false-alarm rate <= 0.05",
+ "max_false_alarm": 0.05,
+ "n_boot": 10000,
+ "in_sample": {
+  "false_alarms": 4,
+  "chunks": 125,
+  "rate": 0.032,
+  "wilson": [
+   0.012512936695839404,
+   0.0793952668657432
+  ],
+  "author_bootstrap_ci": [
+   0.0,
+   0.08333333333333333
+  ],
+  "share_of_resamples_above_max": 0.2178,
+  "macro_author_rate": 0.027777777777777776
+ },
+ "per_author": [
+  {
+   "author": "أبو الفرج عبد الله بن الطيب",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "إيليَّا مطران نصيبين",
+   "chunks": 8,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "الأنبا ميخائيل مطران دمياط",
+   "chunks": 12,
+   "false_alarms": 1,
+   "rate": 0.08333333333333333
+  },
+  {
+   "author": "بولس البوشي",
+   "chunks": 3,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "بولس الراهب",
+   "chunks": 6,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "ثاوذورس أبو قرة",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "حبيب بن خدمة التكريتي اليعقوبي",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "ساويرس بن المقفع",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "صفي الدولة ماجد بن أسعد ابن العسال",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "غبريال بن تريك",
+   "chunks": 12,
+   "false_alarms": 3,
+   "rate": 0.25
+  },
+  {
+   "author": "مرقس بن قنبر الضرير",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "يحيى بن عدي",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  }
+ ],
+ "leave_one_author_out": {
+  "folds": [
+   {
+    "author": "أبو الفرج عبد الله بن الطيب",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "إيليَّا مطران نصيبين",
+    "threshold": 0.057,
+    "chunks": 8,
+    "false_alarms": 0
+   },
+   {
+    "author": "الأنبا ميخائيل مطران دمياط",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 1
+   },
+   {
+    "author": "بولس البوشي",
+    "threshold": 0.057,
+    "chunks": 3,
+    "false_alarms": 0
+   },
+   {
+    "author": "بولس الراهب",
+    "threshold": 0.057,
+    "chunks": 6,
+    "false_alarms": 0
+   },
+   {
+    "author": "ثاوذورس أبو قرة",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "حبيب بن خدمة التكريتي اليعقوبي",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "ساويرس بن المقفع",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "صفي الدولة ماجد بن أسعد ابن العسال",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "غبريال بن تريك",
+    "threshold": 0.049,
+    "chunks": 12,
+    "false_alarms": 7
+   },
+   {
+    "author": "مرقس بن قنبر الضرير",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "يحيى بن عدي",
+    "threshold": 0.057,
+    "chunks": 12,
+    "false_alarms": 0
+   }
+  ],
+  "false_alarms": 8,
+  "chunks": 125,
+  "rate": 0.064,
+  "author_bootstrap_ci": [
+   0.0,
+   0.18253968253968253
+  ],
+  "thresholds": [
+   0.049,
+   0.057,
+   0.057,
+   0.057,
+   0.057,
+   0.057,
+   0.057,
+   0.057,
+   0.057,
+   0.057,
+   0.057,
+   0.057
+  ]
+ }
+}

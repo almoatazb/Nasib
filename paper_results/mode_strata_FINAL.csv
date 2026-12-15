@@ -1,0 +1,15 @@
+﻿stratum,method,probes,files,accuracy,lo,hi,mean_chance_1_over_K
+all,nasib:primary,217,56,0.576,0.440,0.724,0.323
+all,nasib:default,217,56,0.470,0.322,0.649,0.323
+cross-text,nasib:primary,204,54,0.593,0.447,0.741,0.333
+cross-text,nasib:default,204,54,0.495,0.344,0.680,0.333
+within-text,nasib:primary,13,2,0.308,0.000,0.333,0.167
+within-text,nasib:default,13,2,0.077,0.000,0.083,0.167
+cross-text group 01,nasib:primary,29,17,0.897,0.739,1.000,0.500
+cross-text group 01,nasib:default,29,17,0.793,0.615,0.963,0.500
+cross-text group 03,nasib:primary,45,6,0.844,0.647,0.980,0.500
+cross-text group 03,nasib:default,45,6,0.911,0.765,0.984,0.500
+cross-text group 04,nasib:primary,28,15,0.607,0.317,1.000,0.500
+cross-text group 04,nasib:default,28,15,0.607,0.317,1.000,0.500
+cross-text group 05,nasib:primary,102,16,0.392,0.200,0.593,0.167
+cross-text group 05,nasib:default,102,16,0.196,0.086,0.343,0.167

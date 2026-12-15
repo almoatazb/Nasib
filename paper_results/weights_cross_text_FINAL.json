@@ -1,0 +1,32 @@
+{
+ "stratum": "cross-text",
+ "probes": 204,
+ "nested_weights": {
+  "nested_tuned_acc": 0.45098039215686275,
+  "default_acc": 0.4950980392156863,
+  "candidates": 400,
+  "outer_folds": 5
+ },
+ "weight_perturbation_accuracy": {
+  "ngramx0.5": 0.4803921568627451,
+  "ngramx1.5": 0.5049019607843137,
+  "function_wordsx0.5": 0.4950980392156863,
+  "function_wordsx1.5": 0.5049019607843137,
+  "burrowsx0.5": 0.4950980392156863,
+  "burrowsx1.5": 0.5,
+  "sentencex0.5": 0.5049019607843137,
+  "sentencex1.5": 0.4950980392156863,
+  "msttrx0.5": 0.5098039215686274,
+  "msttrx1.5": 0.5098039215686274,
+  "punctuationx0.5": 0.5098039215686274,
+  "punctuationx1.5": 0.4852941176470588,
+  "morphologyx0.5": 0.5049019607843137,
+  "morphologyx1.5": 0.4950980392156863,
+  "connectivesx0.5": 0.4950980392156863,
+  "connectivesx1.5": 0.4950980392156863,
+  "word_lengthsx0.5": 0.5098039215686274,
+  "word_lengthsx1.5": 0.5049019607843137,
+  "pos_proxiesx0.5": 0.5,
+  "pos_proxiesx1.5": 0.5
+ }
+}

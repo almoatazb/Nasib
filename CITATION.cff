@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Nasib, please cite it as below."
+title: "Nasib: a multi-feature stylometric framework for Arabic authorship attribution"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+authors:
+  - family-names: "Al-Said"
+    given-names: "Almoataz B."
+    affiliation: "Kuwait University; Cairo University"
+repository-code: "https://github.com/almoatazb/Nasib"
+keywords:
+  - authorship attribution
+  - stylometry
+  - Arabic
+  - Burrows' Delta
+  - digital humanities

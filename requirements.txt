@@ -1,0 +1,7 @@
+numpy>=1.21
+# optional
+matplotlib>=3.5      # figures in the analysis report
+chardet>=5.0         # encoding detection fallback
+scikit-learn>=1.0    # only for the optional linear-SVM baseline (nasib_validate.py without --no-svm)
+scipy>=1.7           # same
+PyQt6>=6.4           # only for the optional window, nasib_gui.py

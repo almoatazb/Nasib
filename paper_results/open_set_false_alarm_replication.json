@@ -1,0 +1,153 @@
+{
+ "threshold": 0.039,
+ "rule": "smallest gap threshold with open-set false-alarm rate <= 0.05",
+ "max_false_alarm": 0.05,
+ "n_boot": 10000,
+ "in_sample": {
+  "false_alarms": 3,
+  "chunks": 103,
+  "rate": 0.02912621359223301,
+  "wilson": [
+   0.009954187460887338,
+   0.08215974568874726
+  ],
+  "author_bootstrap_ci": [
+   0.0,
+   0.07142857142857142
+  ],
+  "share_of_resamples_above_max": 0.1336,
+  "macro_author_rate": 0.027777777777777776
+ },
+ "per_author": [
+  {
+   "author": "أبو الفرج عبد الله بن الطيب",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "إيليا الثاني",
+   "chunks": 7,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "إيليَّا مطران نصيبين",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "بشر بن السري",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "صليبا بن يوحنا الموصلي",
+   "chunks": 12,
+   "false_alarms": 2,
+   "rate": 0.16666666666666666
+  },
+  {
+   "author": "عبد المسيح بن إسحاق الكندي",
+   "chunks": 12,
+   "false_alarms": 1,
+   "rate": 0.08333333333333333
+  },
+  {
+   "author": "عبد يشوع الصوباوي",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "عمار البصري",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  },
+  {
+   "author": "عمرو بن متى",
+   "chunks": 12,
+   "false_alarms": 0,
+   "rate": 0.0
+  }
+ ],
+ "leave_one_author_out": {
+  "folds": [
+   {
+    "author": "أبو الفرج عبد الله بن الطيب",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "إيليا الثاني",
+    "threshold": 0.039,
+    "chunks": 7,
+    "false_alarms": 0
+   },
+   {
+    "author": "إيليَّا مطران نصيبين",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "بشر بن السري",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "صليبا بن يوحنا الموصلي",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 2
+   },
+   {
+    "author": "عبد المسيح بن إسحاق الكندي",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 1
+   },
+   {
+    "author": "عبد يشوع الصوباوي",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "عمار البصري",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 0
+   },
+   {
+    "author": "عمرو بن متى",
+    "threshold": 0.039,
+    "chunks": 12,
+    "false_alarms": 0
+   }
+  ],
+  "false_alarms": 3,
+  "chunks": 103,
+  "rate": 0.02912621359223301,
+  "author_bootstrap_ci": [
+   0.0,
+   0.07142857142857142
+  ],
+  "thresholds": [
+   0.039,
+   0.039,
+   0.039,
+   0.039,
+   0.039,
+   0.039,
+   0.039,
+   0.039,
+   0.039
+  ]
+ }
+}

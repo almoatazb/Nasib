@@ -1,0 +1,11 @@
+{
+  "title": "Nasib: a multi-feature stylometric framework for Arabic authorship attribution",
+  "upload_type": "software",
+  "description": "Nasib is a Python framework for authorship attribution of Arabic texts. It combines ten stylistic features (word n-grams, function words, corpus-wide Z-normalized Burrows' Delta, sentence structure, MSTTR, punctuation, morphological surface profiles, connectives, word lengths, POS proxies), scores each candidate author by its best-matching reference text, and converts chunk-level scores into evidence levels calibrated against an open-set null. It reports exclusive-phrase textual overlap separately from stylistic evidence, and includes a validation suite (cross-text folds, baselines, ablation, bootstrap intervals) and a reproducible test of the two-text Burrows' Delta degeneracy.",
+  "creators": [{"name": "Al-Said, Almoataz B.", "affiliation": "Kuwait University; Cairo University"}],
+  "version": "1.0.0",
+  "license": {"id": "MIT"},
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["authorship attribution", "stylometry", "Arabic", "Burrows' Delta", "digital humanities", "computational linguistics"]
+}

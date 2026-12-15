@@ -1,0 +1,33 @@
+{
+ "weights": {
+  "ngram": 0.25,
+  "function_words": 0.18,
+  "burrows": 0.17,
+  "sentence": 0.09,
+  "msttr": 0.07,
+  "punctuation": 0.06,
+  "morphology": 0.06,
+  "connectives": 0.05,
+  "word_lengths": 0.04,
+  "pos_proxies": 0.03
+ },
+ "scoring": "instance",
+ "scoring_aggregation": "best",
+ "scoring_top_k": 2,
+ "ngram_max": 3,
+ "mfw_top_n": 200,
+ "min_chars": 500,
+ "normalization": {
+  "diacritics": true,
+  "alef": true,
+  "teh": true,
+  "yeh": true
+ },
+ "min_profile_tokens": 5000,
+ "editorial_patterns": [],
+ "editorial_blocks": [],
+ "author_aliases": {},
+ "candidate_exclude_patterns": [],
+ "markers": [],
+ "candidate_scope": "all"
+}

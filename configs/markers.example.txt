@@ -1,0 +1,5 @@
+# Distinctive words, one per line (lines starting with # are ignored).
+# A plain word is matched together with its prefixes (و ف ب ك ل س ال ...), verbal/participle letters,
+# inflection and pronoun endings. '=word' matches that exact word only; 're:pattern' is a regular expression
+# on the normalized text.
+قثرس

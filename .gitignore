@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+runs/
+results/
+validation_out/
+Corpus/*
+!Corpus/README.md
+!Corpus/UnknownTexts/
+!Corpus/KnownAuthors/
+Corpus/UnknownTexts/*
+Corpus/KnownAuthors/*
+!Corpus/UnknownTexts/.gitkeep
+!Corpus/KnownAuthors/.gitkeep
+*.7z

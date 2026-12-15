@@ -1,0 +1,11 @@
+﻿method,all_probes_acc,all_lo,all_hi,all_texts_correct,cross_text_acc,cross_lo,cross_hi,cross_texts_correct,within_text_correct_of_13
+"Burrows’ Delta, 500 words",62.7,43.3,79.6,36/56,60.8,41.6,78.0,35/54,12
+Character 4-grams,61.3,45.0,76.7,38/56,59.3,43.2,74.5,37/54,12
+"Burrows’ Delta, 200 words",58.5,42.2,74.6,36/56,57.8,40.6,74.5,35/54,9
+Nasib (best file),57.6,43.8,72.5,41/56,59.3,44.7,74.7,41/54,4
+Word unigrams,56.7,41.1,72.3,37/56,55.4,39.3,71.7,36/54,10
+Character 3-grams,54.4,38.6,69.7,34/56,52.9,36.9,69.1,33/54,10
+"Burrows’ Delta, 100 words",53.9,39.8,69.3,38/56,54.4,39.1,71.0,37/54,6
+Function words only,47.9,33.7,63.6,36/56,46.6,31.8,64.5,35/54,9
+Nasib (merged profile),47.0,32.4,64.0,37/56,49.5,33.7,67.7,37/54,1
+"Linear SVM, character 3-grams",43.8,30.1,58.7,34/56,40.2,27.3,55.2,32/54,13
